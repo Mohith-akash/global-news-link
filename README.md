@@ -1,3 +1,3 @@
 # Global News Intelligence: new address
 
-One small page that sends visitors from the old address to the live app.
+Shows the Global News Intelligence dashboard at its old address.
